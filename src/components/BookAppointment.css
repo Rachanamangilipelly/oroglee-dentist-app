@@ -1,0 +1,182 @@
+.book-page { background: var(--cream); min-height: 100vh; }
+
+.book-body { padding: 40px 24px; }
+
+.book-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Dentist Summary */
+.dentist-summary {
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+}
+
+.dentist-summary h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--mid-gray);
+  margin-bottom: 18px;
+}
+
+.summary-dentist {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.summary-photo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--teal-light);
+  flex-shrink: 0;
+}
+
+.summary-dentist h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--charcoal);
+  margin-bottom: 2px;
+}
+
+.summary-dentist p { font-size: 0.85rem; color: var(--teal-dark); font-weight: 600; }
+.summary-qual { color: var(--mid-gray) !important; font-weight: 400 !important; margin-top: 2px; }
+
+.summary-info p {
+  font-size: 0.88rem;
+  color: var(--mid-gray);
+  margin-bottom: 6px;
+  display: flex;
+  gap: 6px;
+}
+
+.summary-fee {
+  color: var(--charcoal) !important;
+  margin-top: 8px;
+  font-size: 0.92rem !important;
+}
+
+.summary-fee strong { color: var(--teal-dark); }
+
+.available-days { margin-top: 16px; }
+
+.avail-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mid-gray);
+  margin-bottom: 8px;
+}
+
+.days-list { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.day-chip {
+  background: var(--light-gray);
+  color: var(--charcoal);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* Form */
+.book-form-wrap { padding: 32px; }
+
+.book-form-wrap h3 {
+  font-size: 1.3rem;
+  color: var(--charcoal);
+  margin-bottom: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 1rem;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* Success */
+.booking-success-page {
+  min-height: 100vh;
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+}
+
+.success-card {
+  background: white;
+  border-radius: 24px;
+  padding: 48px 40px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.success-icon { font-size: 3.5rem; margin-bottom: 16px; display: block; }
+
+.success-card h2 { font-size: 1.8rem; color: var(--charcoal); margin-bottom: 8px; }
+.success-card > p { color: var(--mid-gray); margin-bottom: 28px; }
+
+.confirmation-box {
+  background: linear-gradient(135deg, var(--teal-dark), var(--teal));
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.conf-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.7); margin-bottom: 8px; }
+.conf-code { font-size: 1.8rem; font-weight: 700; color: white; letter-spacing: 0.1em; font-family: 'Fraunces', serif; }
+.conf-hint { font-size: 0.78rem; color: rgba(255,255,255,0.7); margin-top: 8px; }
+
+.success-details {
+  text-align: left;
+  background: var(--light-gray);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 28px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.88rem;
+}
+
+.detail-row:last-child { border-bottom: none; }
+.detail-row span { color: var(--mid-gray); }
+.detail-row strong { color: var(--charcoal); }
+
+.success-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .book-grid { grid-template-columns: 1fr; }
+  .dentist-summary { position: static; }
+}
+
+@media (max-width: 500px) {
+  .form-row { grid-template-columns: 1fr; }
+  .success-card { padding: 32px 24px; }
+}
